@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Demo data persists in browser localStorage via hooks in src/lib/store.ts (user asked for local storage; no backend).
+- All UI strings go through src/lib/i18n.tsx (`t`/`tr`) with en and sw values — the app is bilingual.
+- Sample listings live in src/lib/data.ts with {en, sw} fields and "(sample)" labels.
